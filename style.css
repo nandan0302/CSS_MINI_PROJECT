@@ -10,6 +10,37 @@
     background-size: cover;
 }
 
+.main_box .img_cont {
+
+    display: grid;
+    position: absolute;
+    padding: 5px;
+    left: -1200px;
+    top: 40px;
+
+    width: 60%;
+    height: 80%;
+
+    background-color: rgba(255, 255, 255, 0.219);
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 5px;
+
+    transition: all 0.5s linear;
+}
+.img_box img {
+
+    width: 100%;
+    height: 100%;
+}
+
+.main_box .img_cont .img_box {
+
+    background-size: cover;
+}
+
 .btn_one i{
     color: white;
     font-size: 30px;
@@ -120,5 +151,15 @@
 
 #check:checked ~ .sidebar_menu .btn_two i{
     opacity: 1;
+}
+
+#check:checked ~ .img_cont {
+    left: 400px
+}
+
+.main_box .img_cont .img_box:hover {
+    
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+    transform: scale(1.05);
 }
 
